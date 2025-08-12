@@ -1,7 +1,7 @@
-# ASU Student Job Tracker
+# Student Job Tracker
 
 ## 📌 Problem Statement
-Finding on-campus jobs at Arizona State University can be time-consuming. Students often have to check multiple sources manually, risking missing out on opportunities due to deadlines or slow application responses.
+Finding on-campus jobs at University can be time-consuming. Students often have to check multiple sources manually, risking missing out on opportunities due to deadlines or slow application responses.
 
 ## 🎯 Project Goal
 Build a web application that **automatically tracks and displays ASU on-campus job listings** with filtering, search, and optional email notifications — saving students time and helping them apply before deadlines.
